@@ -1,0 +1,211 @@
+sub_county,Avg Monthly Income (KES),county,Top Challenge
+Ainabkoi,16336.0,Uasin Gishu,Late Delivery of Inputs
+Ainamoi,12850.0,Kericho,Small Land Sizes
+Aldai,5545.0,Nandi,Small Land Sizes
+Alego Usonga,5600.0,Siaya,Drought
+Awendo,26362.0,Migori,Drought
+Bahati,4000.0,Nakuru,Small Land Sizes
+Baringo Central,5392.0,Baringo,Pests and Diseases
+Baringo North,8291.0,Baringo,Drought
+Belgut,6528.0,Kericho,Small Land Sizes
+Bomet Central,9840.0,Bomet,High Cost of Inputs
+Bomet East,14346.0,Bomet,Drought
+Bondo,3709.0,Siaya,Floods/Heavy Rains
+Borabu,18667.0,Nyamira,Pests and Diseases
+Bumula,2600.0,Bungoma,High Cost of Inputs
+Bunyala,5778.0,Busia,Floods/Heavy Rains
+Bura,19536.0,Tana River,Pests and Diseases
+Bureti,11165.0,Kericho,Pests and Diseases
+Butere,3360.0,Kakamega,Difficulty Finding Inputs
+Butula,3506.0,Busia,High Cost of Inputs
+Buuri,9750.0,Meru,Difficulty Finding Inputs
+Chepalungu,9336.0,Bomet,Drought
+Cheptais,3140.0,Bungoma,Pests and Diseases
+Chesumei,14882.0,Nandi,Low Quality Inputs
+Chuka,10066.0,Tharaka-Nithi,Pests and Diseases
+Eldama Ravine,15000.0,Baringo,Drought
+Emgwen,10206.0,Nandi,Pests and Diseases
+Emuhaya,3630.0,Vihiga,Difficulty Finding Inputs
+Etago,2778.0,Kisii,High Cost of Inputs
+Ganze,8710.0,Kilifi,Drought
+Garissa Township,7625.0,Garissa,Drought
+Gem,6567.0,Siaya,Difficulty Finding Inputs
+Githunguri,11150.0,Kiambu,Pests and Diseases
+Hamisi,6433.0,Vihiga,Difficulty Finding Inputs
+Igambang'ombe,7045.0,Tharaka-Nithi,Lack of Capital/Financing
+Igembe Central,12454.0,Meru,Lack of Capital/Financing
+Igembe North,4275.0,Meru,Lack of Capital/Financing
+Igembe South,11583.0,Meru,Low Quality Inputs
+Ikolomani,3380.0,Kakamega,Difficulty Finding Inputs
+Imenti Central,5643.0,Meru,Lack of Capital/Financing
+Imenti North,10729.0,Meru,Difficulty Finding Inputs
+Imenti South,4233.0,Meru,Lack of Capital/Financing
+Isiolo Central,4340.0,Isiolo,Drought
+Juja,32020.0,Kiambu,High Cost of Inputs
+Kabuchai,7100.0,Bungoma,High Cost of Inputs
+Kaiti,4375.0,Makueni,Drought
+Kajiado Central,10200.0,Kajiado,Drought
+Kajiado East,19079.0,Kajiado,Pests and Diseases
+Kajiado North,16154.0,Kajiado,Pests and Diseases
+Kajiado West,10650.0,Kajiado,Drought
+Kaloleni,5903.0,Kilifi,Pests and Diseases
+Kandara,8967.0,Murang'a,High Cost of Inputs
+Kanduyi,11727.0,Bungoma,Pests and Diseases
+Kangundo,14500.0,Machakos,Floods/Heavy Rains
+Kapseret,13059.0,Uasin Gishu,Pests and Diseases
+Kasipul,2493.0,Homa Bay,Floods/Heavy Rains
+Keiyo North,15755.0,Elgeyo/Marakwet,Pests and Diseases
+Keiyo South,6452.0,Elgeyo/Marakwet,Pests and Diseases
+Kenyenya,6438.0,Kisii,Drought
+Kesses,10500.0,Uasin Gishu,High Cost of Inputs
+Khwisero,2588.0,Kakamega,Difficulty Finding Inputs
+Kibwezi East,6556.0,Makueni,Drought
+Kibwezi West,7639.0,Makueni,Drought
+Kieni East,11650.0,Nyeri,High Cost of Inputs
+Kieni West,10167.0,Nyeri,Drought
+Kigumo,8220.0,Murang'a,Pests and Diseases
+Kiharu,18370.0,Murang'a,Drought
+Kilifi North,13714.0,Kilifi,Drought
+Kilifi South,12470.0,Kilifi,Pests and Diseases
+Kilome,6550.0,Makueni,Pests and Diseases
+Kimilili,2993.0,Bungoma,Pests and Diseases
+Kiminini,6000.0,Trans Nzoia,Pests and Diseases
+Kinango,6200.0,Kwale,Drought
+Kinangop,8321.0,Nyandarua,High Cost of Inputs
+Kipkelion East,5967.0,Kericho,Small Land Sizes
+Kipkelion West,10529.0,Kericho,Low Quality Inputs
+Kirinyaga Central,24917.0,Kirinyaga,High Cost of Inputs
+Kirinyaga East,3800.0,Kirinyaga,High Cost of Inputs
+Kirinyaga West,5400.0,Kirinyaga,Low Quality Inputs
+Kisii Central,6062.0,Kisii,Pests and Diseases
+Kisii South,14836.0,Kisii,High Cost of Inputs
+Kisumu West,7391.0,Kisumu,Drought
+Kitui Central,9265.0,Kitui,Floods/Heavy Rains
+Kitui East,3814.0,Kitui,Pests and Diseases
+Kitui Rural,7880.0,Kitui,Pests and Diseases
+Kitui South,7611.0,Kitui,Pests and Diseases
+Kitui West,11139.0,Kitui,Pests and Diseases
+Kitutu Central,6180.0,Kisii,High Cost of Inputs
+Konoin,11779.0,Bomet,High Cost of Inputs
+Kuresoi North,4400.0,Nakuru,Floods/Heavy Rains
+Kuria East,10543.0,Migori,Drought
+Kuria West,8694.0,Migori,Drought
+Kwanza,5486.0,Trans Nzoia,Pests and Diseases
+Laikipia East,8818.0,Laikipia,Pests and Diseases
+Laikipia North,2823.0,Laikipia,Drought
+Laikipia West,8091.0,Laikipia,Drought
+Lamu West,4620.0,Lamu,Pests and Diseases
+Likuyani,3171.0,Kakamega,Pests and Diseases
+Limuru,19000.0,Kiambu,High Cost of Inputs
+Loitokitok,22144.0,Kajiado,Pests and Diseases
+Lokichar,1000.0,Turkana,Drought
+Luanda,9421.0,Vihiga,Difficulty Finding Inputs
+Lugari,5014.0,Kakamega,Floods/Heavy Rains
+Lunga Lunga,9562.0,Kwale,Drought
+Lurambi,8143.0,Kakamega,High Cost of Inputs
+Machakos Town,12229.0,Machakos,Floods/Heavy Rains
+Magarini,5565.0,Kilifi,Drought
+Makueni Subcounty,8377.0,Makueni,High Cost of Inputs
+Malava,7010.0,Kakamega,Floods/Heavy Rains
+Malindi,13670.0,Kilifi,Drought
+Manyatta,19041.0,Embu,High Cost of Inputs
+Marakwet West,14807.0,Elgeyo/Marakwet,High Cost of Inputs
+Marani,3214.0,Kisii,Drought
+Marigat,4400.0,Baringo,Drought
+Masaba North,5962.0,Nyamira,Pests and Diseases
+Masaba South,7373.0,Kisii,Drought
+Masinga,5848.0,Machakos,Floods/Heavy Rains
+Matayos,8512.0,Busia,Drought
+Mathioya,13214.0,Murang'a,Drought
+Mathira West,4973.0,Nyeri,High Cost of Inputs
+Matuga,15940.0,Kwale,Drought
+Matungu,9500.0,Kakamega,Difficulty Finding Inputs
+Matungulu,12000.0,Machakos,Floods/Heavy Rains
+Mavoko,14000.0,Machakos,Drought
+Mbeere North,6092.0,Embu,High Cost of Inputs
+Mbeere South,7158.0,Embu,Pests and Diseases
+Mbooni,9500.0,Makueni,High Cost of Inputs
+Mogotio,5600.0,Baringo,Drought
+Moiben,14000.0,Uasin Gishu,Pests and Diseases
+Molo,5800.0,Nakuru,High Cost of Inputs
+Moyale,8000.0,Marsabit,Pests and Diseases
+Msambweni,13392.0,Kwale,Pests and Diseases
+Mt Elgon,23360.0,Bungoma,Pests and Diseases
+Muhoroni,7253.0,Kisumu,Pests and Diseases
+Mukurweini,4867.0,Nyeri,High Cost of Inputs
+Mumias East,3625.0,Kakamega,High Cost of Inputs
+Mumias West,3164.0,Kakamega,Difficulty Finding Inputs
+Murang`a South,6157.0,Murang'a,High Cost of Inputs
+Mwala,10864.0,Machakos,Floods/Heavy Rains
+Mwatate,5440.0,Taita/Taveta,Pests and Diseases
+Mwea East,6955.0,Kirinyaga,High Cost of Inputs
+Mwea West,11583.0,Kirinyaga,High Cost of Inputs
+Mwimbi,7300.0,Tharaka-Nithi,High Cost of Inputs
+Mwingi Central,5862.0,Kitui,Drought
+Mwingi North,21000.0,Kitui,Floods/Heavy Rains
+Mwingi West,8414.0,Kitui,Pests and Diseases
+Naivasha,26133.0,Nakuru,Pests and Diseases
+Nakuru West,14000.0,Nakuru,Lack of Capital/Financing
+Nambale,14444.0,Busia,High Cost of Inputs
+Nandi Hills,12331.0,Nandi,Difficulty Finding Inputs
+Narok East,5767.0,Narok,Drought
+Narok North,6467.0,Narok,Floods/Heavy Rains
+Narok South,7818.0,Narok,Drought
+Narok West,27500.0,Narok,Drought
+Ndaragwa,3771.0,Nyandarua,Pests and Diseases
+Ndhiwa,4954.0,Homa Bay,Drought
+North Horr,9833.0,Marsabit,Drought
+Nyakach,5393.0,Kisumu,Pests and Diseases
+Nyali,13167.0,Mombasa,Drought
+Nyamache,8071.0,Kisii,High Cost of Inputs
+Nyamira South,5587.0,Nyamira,High Cost of Inputs
+Nyando,8824.0,Kisumu,Pests and Diseases
+Nyatike,5929.0,Migori,Drought
+Nyeri Central,2933.0,Nyeri,High Cost of Inputs
+Ol Kalou,16350.0,Nyandarua,High Cost of Inputs
+Oljoro Orok,9331.0,Nyandarua,High Cost of Inputs
+Othaya,5333.0,Nyeri,High Cost of Inputs
+Pokot North,4900.0,West Pokot,Drought
+Pokot South,6492.0,West Pokot,Drought
+Rabai,6479.0,Kilifi,Drought
+Rarieda,6279.0,Siaya,Drought
+Rongai,14707.0,Nakuru,Low Quality Inputs
+Rongo,21775.0,Migori,Drought
+Runyenjes,12989.0,Embu,Pests and Diseases
+Sabatia,7662.0,Vihiga,Difficulty Finding Inputs
+Saku,8562.0,Marsabit,Drought
+Samburu Central,12682.0,Samburu,Drought
+Samburu East,35000.0,Samburu,Drought
+Samia,3500.0,Busia,Drought
+Seme,2032.0,Kisumu,Floods/Heavy Rains
+Shinyalu,6244.0,Kakamega,Difficulty Finding Inputs
+Sigowet/Soin,7956.0,Kericho,Drought
+Sirisia,2714.0,Busia,Pests and Diseases
+Sotik,7972.0,Bomet,Pests and Diseases
+Soy,6000.0,Uasin Gishu,Pests and Diseases
+Suba,9257.0,Homa Bay,Drought
+Suna East,4079.0,Migori,Drought
+Suna West,6450.0,Migori,Drought
+Taveta,9633.0,Taita/Taveta,High Cost of Inputs
+Teso North,4700.0,Busia,Pests and Diseases
+Teso South,4853.0,Busia,High Cost of Inputs
+Tetu,3667.0,Nyeri,Pests and Diseases
+Thika Town,9286.0,Kiambu,Floods/Heavy Rains
+Tigania East,1992.0,Meru,Lack of Capital/Financing
+Tigania West,5225.0,Meru,High Cost of Inputs
+Tinderet,3760.0,Nandi,Drought
+Tongaren,4659.0,Bungoma,Lack of Capital/Financing
+Transmara East,2631.0,Narok,Drought
+Transmara West,7150.0,Narok,Drought
+Turbo,12725.0,Uasin Gishu,High Cost of Inputs
+Ugenya,9150.0,Siaya,Floods/Heavy Rains
+Ugunja,4258.0,Siaya,Low Quality Inputs
+Uriri,5782.0,Migori,High Cost of Inputs
+Vihiga Subcounty,5223.0,Vihiga,Low Quality Inputs
+Voi,14279.0,Taita/Taveta,Drought
+Wajir South,12214.0,Wajir,Pests and Diseases
+Webuye East,3125.0,Bungoma,Pests and Diseases
+Webuye West,13538.0,Bungoma,Pests and Diseases
+West Pokot Subcounty,3262.0,West Pokot,Low Quality Inputs
+Wundanyi,12654.0,Taita/Taveta,Drought
+Yatta,6412.0,Machakos,Floods/Heavy Rains
